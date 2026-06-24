@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROJECT 1- DECODELABS</title>
+    <link rel="stylesheet" href="css/master.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="header__container">
+            <img src="assets/logo.png" alt="DecodeLabs Company Logo" class="header__logo">
+            <nav class="header__nav nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#" class="nav__link">Home</a></li>
+                    <li class="nav__item"><a href="#" class="nav__link">About</a></li>
+                    <li class="nav__item"><a href="#" class="nav__link">Services</a></li>
+                    <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="hero">
+            <div class="hero__content">
+                <h1 class="hero__title">Welcome to Project 1</h1>
+                <p class="hero__description">I'm an intern at DecodeLabs (Batch 2026), currently completing
+                    Project 1 of the Industrial Training Kit — mastering semantic HTML
+                    and CSS architecture from the ground up.</p>
+                <button class="button button--primary hero__button">Show My Skills</button>
+            </div>
+        </section>
+
+        <section class="content-grid">
+            <article class="card content-grid__item">
+                <picture class="card__picture">
+                    <source srcset="assets/card1.avif" type="assets/card1.avif">
+                    <source srcset="assets/card1.webp" type="assets/card1.webp">
+                    <img src="assets/card1.jfif" alt="A placeholder image for card 1" class="card__image" width="400"
+                        height="250">
+                </picture>
+                <div class="card__body">
+                    <h2 class="card__title">Semantic HTML</h2>
+                    <p class="card__text">We rely on HTML5 landmarks and tags to provide a rich structural meaning to
+                        the page, avoiding generic div soup.</p>
+                </div>
+            </article>
+
+            <article class="card content-grid__item">
+                <picture class="card__picture">
+                    <source srcset="assets/card2.avif" type="card2.avif">
+                    <source srcset="assets/card2.webp" type="card2.webp">
+                    <img src="assets/card2.webp" alt="A placeholder image for card 2" class="card__image" width="400"
+                        height="250">
+                </picture>
+                <div class="card__body">
+                    <h2 class="card__title">CSS Grid Layout</h2>
+                    <p class="card__text">The macro layout relies entirely on a modern 12-column CSS Grid with properly
+                        scoped columns and gaps.</p>
+                </div>
+            </article>
+
+            <article class="card content-grid__item">
+                <picture class="card__picture">
+                    <source srcset="assets/card3.avif" type="assets/card3.avif">
+                    <source srcset="assets/card3.webp" type="assets/card3.webp">
+                    <img src="assets/card3.jfif" alt="A placeholder image for card 3" class="card__image" width="300"
+                        height="100">
+                </picture>
+                <div class="card__body">
+                    <h2 class="card__title">BEM Methodology</h2>
+                    <p class="card__text">Styles are strictly written without using IDs, utilizing Blocks, Elements, and
+                        Modifiers to keep CSS modular.</p>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer id="contact" class="footer">
+        <div class="footer__contact">
+            <h2 class="footer__title">Get in Touch</h2>
+            <p class="footer__info">Email: decodelabs.tech@gmail.com[Email address]</p>
+            <p class="footer__info">Web: www.decodelabs.tech</p>
+            <p class="footer__info">Phone: +91 89330 06408</p>
+            <p class="footer__info">Greater Lucknow, India | Batch 2026</p>
+        </div>
+    </footer>
+</body>
+
+</html>
